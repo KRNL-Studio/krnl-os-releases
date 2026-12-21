@@ -1,35 +1,35 @@
 {
-  "version": "0.1.0",
-  "notes": "KRNL OS 0.1.0",
-  "pub_date": "2026-12-17T20:56:23.108Z",
+  "version": "0.1.1",
+  "notes": "KRNL OS 0.1.1",
+  "pub_date": "2026-12-21T12:31:01.342Z",
   "platforms": {
     "linux-x86_64-deb": {
-      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.0/krnl-os_0.1.0_amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFptREdjRVFOOU5MdjIvd0VOQWlYdXkrdEhKbWJPZm5uRk9lZCtrbHJyczE4Q0dSRTh4QkZqdlJiajZVczYyaUZRK3FoZTFmOUpRekp6dFoxak52cUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwNjA1CWZpbGU6S1JOTCBPU18wLjEuMF9hbWQ2NC5kZWIJdmVyc2lvbjowLjEuMApzSHZPMWllSDJEU1pzMVJPVmNMNGZKN0lwS25ZWmNTaTFoVE1BdUwxYjEvWThkeWpIQmpmWHB0NGkwbmdZK2xzVmFSN3FISmtmWG12b3hYOVh4MU9CUT09Cg=="
+      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.1/krnl-os_0.1.1_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFNGWGwrdE4yUnpZcmladW1nVDh4VCs1MlY4b3hTWEFDZld3SWlnRW04b2o1bXhsV1hiNk5VWlpPYm5OK1VYWDNZUHJHMXozNWdELzZ3UU9EdkNHZWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU2MTA5CWZpbGU6S1JOTCBPU18wLjEuMV9hbWQ2NC5kZWIJdmVyc2lvbjowLjEuMQpmUWgxb3k3RlkycmJIaGdqMU9UUUxtZ0ZzOUV1K2FBRWcrNytNTmpoMTNrY3M5a2FCdkJOa3R0bk5vQjFtSVc5bVQ4dCtzK2FySTZQVERiQmhNZS9CUT09Cg=="
     },
     "linux-x86_64": {
-      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.0/krnl-os_0.1.0_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRGE1QlNYcUMwT1JtQXFmNmp0TjRUNWJodk9zVm12MUZmYjBZUjB2VEcrNW1mbkZ3c2krS1I1cFVpY1pyWnRZY0RjWjdNejZkZ3JuNzdJTkFHNG91a1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwNjA2CWZpbGU6S1JOTCBPU18wLjEuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4wCm5MNjdLK1V5K0J4WE52UlpQMk9OajhZZS92QnBTY1JqZTR2cjA4L21acjdQemZzQXBiM1E0b0FZZXlHTG5jSm9raUxwTW9wdXZXTU9yZFJLM0hUOEJBPT0K"
+      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.1/krnl-os_0.1.1_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRGFnWHNHOGlnNkdNUlBKanBuMTVHWUhrV1pSVmtidk9jaEhFWGowaStzQkFGdk8xTlhyZ1pCMURuNWV5bTQ3eXpIYVdTR29MUWNDcTVQT3dKdTJpR2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU2MTA5CWZpbGU6S1JOTCBPU18wLjEuMV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4xCmhobTROaWRoOUx0ckdsa0dhaTl1L2xUY0g5dzBFZ3J3R0VjLzFhNmsrSnduT01iY2hvRnpkODNreFg1QU50WnBlTnh3U0VyYyswbDAxcjBUN3k0SkFBPT0K"
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.0/krnl-os_0.1.0_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRGE1QlNYcUMwT1JtQXFmNmp0TjRUNWJodk9zVm12MUZmYjBZUjB2VEcrNW1mbkZ3c2krS1I1cFVpY1pyWnRZY0RjWjdNejZkZ3JuNzdJTkFHNG91a1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwNjA2CWZpbGU6S1JOTCBPU18wLjEuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4wCm5MNjdLK1V5K0J4WE52UlpQMk9OajhZZS92QnBTY1JqZTR2cjA4L21acjdQemZzQXBiM1E0b0FZZXlHTG5jSm9raUxwTW9wdXZXTU9yZFJLM0hUOEJBPT0K"
+      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.1/krnl-os_0.1.1_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRGFnWHNHOGlnNkdNUlBKanBuMTVHWUhrV1pSVmtidk9jaEhFWGowaStzQkFGdk8xTlhyZ1pCMURuNWV5bTQ3eXpIYVdTR29MUWNDcTVQT3dKdTJpR2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU2MTA5CWZpbGU6S1JOTCBPU18wLjEuMV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4xCmhobTROaWRoOUx0ckdsa0dhaTl1L2xUY0g5dzBFZ3J3R0VjLzFhNmsrSnduT01iY2hvRnpkODNreFg1QU50WnBlTnh3U0VyYyswbDAxcjBUN3k0SkFBPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.0/krnl-os_0.1.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFlwSTJ2MlRSR3dXWVIvV1dCSEd6ckY1bzBXVHFycjZqQVVjQnNSQk1tT0djUnYxUFJ1RVJ5N2NselUxQkE1OGdVQUliUThocFFCbmlrdHZhN3NhN1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwNjA2CWZpbGU6S1JOTCBPUy5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKUm1RazdVQnpzbG1BV1Exa3A2Z1JGcUJzYmZtZW95MkVITlBYbjhIQzY5MklqYUFXWW8vc05NOE9Kek1IOG15TnRvZ0ZxSGxMRmpRR29lME41MmhSQVE9PQo="
+      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.1/krnl-os_0.1.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFZIM1BIb1huWGRwYVBVWThXMkUyVVV0d0czbkNnU3ltNWJCRGVmeFN1Y0VKYXB2d2hlYWNjVDRBNzlmdjJUbUNRbXRjRGlvK29ub2hFK2NSdWpjRndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU2MTA5CWZpbGU6S1JOTCBPUy5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEKNnJpeWtSU3VDeEtDaVBPQjZ0cDErNVF2eXRWUE5uSlMvdGNBKzNvRnp3emJYZzBiZm1CTSsyZXduUzZwVXB4N2NRTDlteGp6WmxXVHdCdFdBeFFGQ1E9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.0/krnl-os_0.1.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFlwSTJ2MlRSR3dXWVIvV1dCSEd6ckY1bzBXVHFycjZqQVVjQnNSQk1tT0djUnYxUFJ1RVJ5N2NselUxQkE1OGdVQUliUThocFFCbmlrdHZhN3NhN1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwNjA2CWZpbGU6S1JOTCBPUy5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKUm1RazdVQnpzbG1BV1Exa3A2Z1JGcUJzYmZtZW95MkVITlBYbjhIQzY5MklqYUFXWW8vc05NOE9Kek1IOG15TnRvZ0ZxSGxMRmpRR29lME41MmhSQVE9PQo="
+      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.1/krnl-os_0.1.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFZIM1BIb1huWGRwYVBVWThXMkUyVVV0d0czbkNnU3ltNWJCRGVmeFN1Y0VKYXB2d2hlYWNjVDRBNzlmdjJUbUNRbXRjRGlvK29ub2hFK2NSdWpjRndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU2MTA5CWZpbGU6S1JOTCBPUy5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEKNnJpeWtSU3VDeEtDaVBPQjZ0cDErNVF2eXRWUE5uSlMvdGNBKzNvRnp3emJYZzBiZm1CTSsyZXduUzZwVXB4N2NRTDlteGp6WmxXVHdCdFdBeFFGQ1E9PQo="
     },
     "darwin-aarch64-app": {
-      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.0/krnl-os_0.1.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFlwSTJ2MlRSR3dXWVIvV1dCSEd6ckY1bzBXVHFycjZqQVVjQnNSQk1tT0djUnYxUFJ1RVJ5N2NselUxQkE1OGdVQUliUThocFFCbmlrdHZhN3NhN1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwNjA2CWZpbGU6S1JOTCBPUy5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKUm1RazdVQnpzbG1BV1Exa3A2Z1JGcUJzYmZtZW95MkVITlBYbjhIQzY5MklqYUFXWW8vc05NOE9Kek1IOG15TnRvZ0ZxSGxMRmpRR29lME41MmhSQVE9PQo="
+      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.1/krnl-os_0.1.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFZIM1BIb1huWGRwYVBVWThXMkUyVVV0d0czbkNnU3ltNWJCRGVmeFN1Y0VKYXB2d2hlYWNjVDRBNzlmdjJUbUNRbXRjRGlvK29ub2hFK2NSdWpjRndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU2MTA5CWZpbGU6S1JOTCBPUy5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEKNnJpeWtSU3VDeEtDaVBPQjZ0cDErNVF2eXRWUE5uSlMvdGNBKzNvRnp3emJYZzBiZm1CTSsyZXduUzZwVXB4N2NRTDlteGp6WmxXVHdCdFdBeFFGQ1E9PQo="
     },
     "darwin-x86_64-app": {
-      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.0/krnl-os_0.1.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFlwSTJ2MlRSR3dXWVIvV1dCSEd6ckY1bzBXVHFycjZqQVVjQnNSQk1tT0djUnYxUFJ1RVJ5N2NselUxQkE1OGdVQUliUThocFFCbmlrdHZhN3NhN1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwNjA2CWZpbGU6S1JOTCBPUy5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKUm1RazdVQnpzbG1BV1Exa3A2Z1JGcUJzYmZtZW95MkVITlBYbjhIQzY5MklqYUFXWW8vc05NOE9Kek1IOG15TnRvZ0ZxSGxMRmpRR29lME41MmhSQVE9PQo="
+      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/app-v0.1.1/krnl-os_0.1.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFZIM1BIb1huWGRwYVBVWThXMkUyVVV0d0czbkNnU3ltNWJCRGVmeFN1Y0VKYXB2d2hlYWNjVDRBNzlmdjJUbUNRbXRjRGlvK29ub2hFK2NSdWpjRndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU2MTA5CWZpbGU6S1JOTCBPUy5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEKNnJpeWtSU3VDeEtDaVBPQjZ0cDErNVF2eXRWUE5uSlMvdGNBKzNvRnp3emJYZzBiZm1CTSsyZXduUzZwVXB4N2NRTDlteGp6WmxXVHdCdFdBeFFGQ1E9PQo="
     }
   }
 }
