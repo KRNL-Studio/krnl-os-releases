@@ -1,23 +1,23 @@
 {
-  "version": "0.1.3",
-  "notes": "krnld 0.1.3",
-  "pub_date": "2026-12-23T01:57:09.885Z",
+  "version": "0.1.4",
+  "notes": "krnld 0.1.4",
+  "pub_date": "2026-12-23T14:52:31.056Z",
   "platforms": {
     "linux-x86_64": {
-      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/krnld-v0.1.3/krnld-0.1.3-x86_64-unknown-linux-gnu.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRGJUeHREZ2o4dXVwMHZtcjZRaE1OQkVpWVpnNWNwN2d5UnBNYytnUWFRMzdHQWxXV1UvSEJZMDh6RThPcFBjYnB0RjE5ZXFpN2dkVDRZUjBsaEsxZ3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkwNDI5CWZpbGU6a3JubGQtMC4xLjMteDg2XzY0LXVua25vd24tbGludXgtZ251LnRhci5negl2ZXJzaW9uOjAuMS4zCnJBV2gxdmwrWHc1S0dlYmRSaTdtSUQwaFFOR0FTWVQwWW03ZGNMdnBKNC9IZE1CZWFGQWdVUVdpS2grRmU1RVB0RGdFNnpOTHVKRmF2VHhPbzZTMEF3PT0K"
+      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/krnld-v0.1.4/krnld-0.1.4-x86_64-unknown-linux-gnu.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFNXdG9YWnQ5MFdrb0Eyd0xoU3krMGFlUERlWEtPZ1pmUjZEUmg5TW5MNUFkSlpMdjkvMVNrRlBmdzA2R3IzWjZCVDl2VXlqZTBtbXVXbXhYNys1MVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM2Nzk5CWZpbGU6a3JubGQtMC4xLjQteDg2XzY0LXVua25vd24tbGludXgtZ251LnRhci5negl2ZXJzaW9uOjAuMS40CllxODg0ZWd4OVhyOElPTnp1U0J0SWEzSnBNTm9LV3AwbDFPSWxjY2xUYnA2M3QvUFNTWVFEcVFweEU3OXExSDFKdG0zeEs1cFlBUjRoZnJkNUJHbEJBPT0K"
     },
     "linux-aarch64": {
-      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/krnld-v0.1.3/krnld-0.1.3-aarch64-unknown-linux-gnu.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRGVWTGxNWGNlc3oxR0NOQ1I5ZHlZbUx2aTYrYWxSM24zNUd0Q0YzNURLMWFuWHIwaTd2RHY2RWpzdTdUUzZpaCtYalQ4ak5kYTdmb1JRK3grdlhqendrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkwNDI5CWZpbGU6a3JubGQtMC4xLjMtYWFyY2g2NC11bmtub3duLWxpbnV4LWdudS50YXIuZ3oJdmVyc2lvbjowLjEuMwpGMnJSV09JTS9BbStadXRNVWRETGo0dTNPMWloL2RxV3BvUzNkYUxlTnNyaTNNSU8rM1pmVmtKVWErS25SdVN5cmZ6OGdtRU9OQ2JzR0pvdmQ1Rm9Edz09Cg=="
+      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/krnld-v0.1.4/krnld-0.1.4-aarch64-unknown-linux-gnu.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFhHZ0VvY3JvdmMyUUw0Q0lJR3JMMVBtS1NJOG5WTmJMRlg3Ym9mT1J6YmNFMGNpekFqVUNXSEpGdytsTkNuT0g2VEpUZTdlSlh1OFU2L0NWdDVCL3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM2Nzk5CWZpbGU6a3JubGQtMC4xLjQtYWFyY2g2NC11bmtub3duLWxpbnV4LWdudS50YXIuZ3oJdmVyc2lvbjowLjEuNAptRHhRbENCWERqQzhzUkk3a3dSSkhpd0hDRUUzdFM1V1ZQRy9sZkRvSWxBQVlWQmMwVVhWdkpmZmtPeXltQXdJK2cycXV1TXJsckVickN3dTdMeHZDUT09Cg=="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/krnld-v0.1.3/krnld-0.1.3-aarch64-apple-darwin.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRGZSRXdPU0dKYUdsQkczbHhoYnF3eTNoaFdlM2Urd2tXc291a0d6c2lGRmZXYTZET3lnbzhtY1l1U3JQZFU4UWlVQmFuUVA2QUZneko1YzNZRVg5ZGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkwNDI5CWZpbGU6a3JubGQtMC4xLjMtYWFyY2g2NC1hcHBsZS1kYXJ3aW4udGFyLmd6CXZlcnNpb246MC4xLjMKR0V1SGxFVFd2enhmWm00ZUZjYnZTdFVPV3NWTW50NG51YUhhSk8wWEtDUUNBQVRYN2RhYlZXUkxRbXhTaHNqS0VKQW1FVFYzNnUrUk1mR0p5RkU3Qmc9PQo="
+      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/krnld-v0.1.4/krnld-0.1.4-aarch64-apple-darwin.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFN4bGlaSXNDOG9kc0VDSVc3TkI4cFZRdGxVbGNDRUJDS05VVXI4dGRWbm12M3JubjdXR2FqUTIzMGRST3JEcjRldUp5YzA2NXdScGgzUVp1WDA5S2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM2ODAwCWZpbGU6a3JubGQtMC4xLjQtYWFyY2g2NC1hcHBsZS1kYXJ3aW4udGFyLmd6CXZlcnNpb246MC4xLjQKdy9XU3JKU3YyL3FnS0FlYUMzMDROV0tHbU5hQ2kwUFNBa3BheVlVY2tqd0M4aTdJK1FnMUx1eHQ4RXpxbXlnODBqNUw0VWp4WWIzTnJCZHZZOEVPQkE9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/krnld-v0.1.3/krnld-0.1.3-x86_64-apple-darwin.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFEza0hUdElwcHloNElPanNvU0NEclpCdVMyM0hDNDVZQW1SNGNsWWxNYzBqK3pvb2tLbUhPQ3ZVYUdXaWlXcTliTEFRYitqT1B0eVNZVTFHUmw3YWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkwNDI5CWZpbGU6a3JubGQtMC4xLjMteDg2XzY0LWFwcGxlLWRhcndpbi50YXIuZ3oJdmVyc2lvbjowLjEuMwpEWTFTUW5aa25qUHViVDFEcUgrdG95OWRTRUtKSXMrNEdKQjlzdDFuQUVqaGNNRzZWdkRvZ3FBd0lCd0FTbm4zbU93WUZPdzFsa3REdWg5bzJ5SUNBQT09Cg=="
+      "url": "https://github.com/KRNL-Studio/krnl-os-releases/releases/download/krnld-v0.1.4/krnld-0.1.4-x86_64-apple-darwin.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV3RWZ1AxOWRhRFJtK0JQbjNmelEvZ2VhUDdjbmYxbzQ1SUhLV0h0aUxwYUYwSndIL3kvUTNEYi9STENtSm9xbVlqcmxvR1FEMEN1eWc0SEk2WmFMbHk2QTlBeFJzSEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM2ODAwCWZpbGU6a3JubGQtMC4xLjQteDg2XzY0LWFwcGxlLWRhcndpbi50YXIuZ3oJdmVyc2lvbjowLjEuNApvcGhzbmhsV3BuUmdzUWtKZzN0a3dwVlZaOFQ3V2VXOVAwM0xHbkNNU2hBMk9UOUw4aUEwK2QrVXNDbGdFNHZrVUZuSFdhekZLaCtNTXJ2blhHbUZEQT09Cg=="
     }
   }
 }
